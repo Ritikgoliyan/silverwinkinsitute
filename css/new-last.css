@@ -1,0 +1,125 @@
+ header {
+    width: 100%;
+    height: 90vh;
+    background-color: rgb(255, 255, 255);
+}
+
+header nav {
+    height: 80px;
+}
+
+header nav ul li {
+    height: 64px;
+    list-style: none;
+    margin: 15px;
+    margin-left: 55px;
+    line-height: 50px;
+    transition: all linear 0.3s;
+    cursor: pointer;
+    text-align: center;
+}
+
+header nav ul li a:hover {
+    color: orange !important;
+    border-bottom: 5px solid orange;
+
+}
+
+header .container .left .btna .mybutton {
+    border: 2px solid orange;
+    color: orange;
+}
+
+header .container .left .btna .mybutton-sev {
+    background-color: rgb(3, 121, 145);
+    color: rgb(255, 255, 255);
+}
+
+.btn-rotate {
+    transform: rotate(90deg);
+    
+}
+
+section {
+    width: 100%;
+    height: auto;
+    box-sizing: border-box;
+}
+
+.display-none {
+    width: 21%;
+    height: 380px;
+}
+
+.card-board:hover {
+    background-color: #f6c36561;
+}
+
+.card-board-2:hover {
+    background-color: rgba(161, 239, 161, 0.315);
+}
+
+.card-board-3 {
+    background-color: rgb(57, 57, 57);
+}
+
+.card-board-3 .card-text {
+    color: gray;
+}
+
+.card-board-3 .cardhead {
+    color: white;
+}
+
+.card-board-3 .card-foot {
+    background-color: rgb(92, 92, 92);
+}
+
+.card-board-3 .card-foot .box-2 {
+    background-color: rgb(255, 255, 255);
+}
+
+.a {
+    background-color: white;
+}
+
+.a .cardhead {
+    color: black;
+}
+
+.a .card-text {
+    color: black;
+}
+
+.a .card-foot {
+    background-color: black;
+}
+
+.a .card-foot .box-2 {
+    background-color: orange;
+}
+.btn-port{
+    width: 180px;
+}
+
+@media (max-width:500px) {
+    .btn-rotate {
+        margin-top: -15px;
+        width: 180px;
+        display: block;
+        transform: rotate(0deg);
+    }
+
+    .sidepic {
+        margin-top: 110px;
+    }
+
+    .sociallink {
+        border-top-left-radius: 0px;
+    }
+
+    .display-none {
+        display: none;
+    }
+
+} 
